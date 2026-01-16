@@ -37,7 +37,7 @@ footer {
 }
 #circle {
     position: absolute;
-    border-radius: 50%;
+    border-radius: 100%;
     background-color: red;
     width:25px;
     height:25px;
@@ -57,7 +57,28 @@ footer {
     background-color: rgba(128, 128, 128, 0.5);
 }
 #settings {
+    position:fixed;
+    top:25%;
+    left:25%;
     width:0%;
     height:0%;
     background-color: gray;
+    border-radius: 12px;
+    text-align: center;
+}
+button {
+    width:25%;
+    border: 3px solid black;
+    border-radius: 8px;
+    transition: 0.5s;
+}
+button:hover{
+    background-color: gray;
+}
+.settingsBox{
+    display: inline;
+    background-color: aliceblue;
+}
+select{
+    width:10%;
 }
